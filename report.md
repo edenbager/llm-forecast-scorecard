@@ -2,9 +2,9 @@
 
 4 weeks = pipeline check, not proof. A 5-point edge likely needs 1+ year.
 
-Log counts (all versions): ok 9, invalid 0, no data 0, no run 5, late 0, split 0, budget 0
+Log counts (all versions): ok 10, invalid 0, no data 0, no run 5, late 0, split 0, budget 0
 Versions tried: v1, v2
-API spend this month (estimate from token counts): $0.0002 of $0.25 budget
+API spend this month (estimate from token counts): $0.0005 of $0.25 budget
 
 ## Prompt version v1
 
@@ -23,15 +23,15 @@ Calibration (p_up buckets):
 
 ## Prompt version v2
 
-- n_days: 7, calls scored: 70
-- Hit rate (each on its own calls that picked a side): LLM 0.487 (n=39); base_rate 0.500 (n=68); coin flip 0.500
-- Brier: LLM 0.254, base_rate 0.250, always 0.5: 0.250
-- Main result: mean per-day (LLM Brier - base_rate Brier) +0.004; interval needs 20+ days
+- n_days: 8, calls scored: 80
+- Hit rate (each on its own calls that picked a side): LLM 0.535 (n=43); base_rate 0.513 (n=78); coin flip 0.500
+- Brier: LLM 0.253, base_rate 0.250, always 0.5: 0.250
+- Main result: mean per-day (LLM Brier - base_rate Brier) +0.003; interval needs 20+ days
 
 Calibration (p_up buckets):
 
 | bucket | n | mean p_up | share up |
 |---|---|---|---|
 | <0.45 | 7 | hidden (n < 30) | hidden (n < 30) |
-| 0.45-0.55 | 62 | 0.494 | 0.452 |
+| 0.45-0.55 | 72 | 0.494 | 0.444 |
 | >0.55 | 1 | hidden (n < 30) | hidden (n < 30) |
