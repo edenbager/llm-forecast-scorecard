@@ -2,9 +2,9 @@
 
 4 weeks = pipeline check, not proof. A 5-point edge likely needs 1+ year.
 
-Log counts (all versions): ok 10, invalid 0, no data 0, no run 5, late 0, split 0, budget 0
+Log counts (all versions): ok 11, invalid 0, no data 0, no run 12, late 0, split 0, budget 0
 Versions tried: v1, v2
-API spend this month (estimate from token counts): $0.0005 of $0.25 budget
+API spend this month (estimate from token counts): $0.0007 of $0.25 budget
 
 ## Prompt version v1
 
